@@ -6,7 +6,7 @@ ease of use, extensive libraries, and strong community support. Many existing bi
 already written in these languages, making it easier for new projects to build on top of existing solutions.
 
 However, Go's simplicity, performance, and concurrency make it a strong fit for compute-heavy pipelines and portable command-
-line tools. This list curates Go-based bioinformatics software that is actively maintained and useful in practice.
+line tools. This list curates Go-based bioinformatics software that is maintained or still in use.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for curation and audit policy, and [ARCHIVED.md](ARCHIVED.md) for inactive
 projects. Contributions are welcome via pull requests or issues.
@@ -37,8 +37,6 @@ See also [awesome-biology](https://github.com/raivivek/awesome-biology) and
 focusing on complex workflow constructs, compiling to a single binary, and providing powerful file naming and
 comprehensive audit reports for every output.
 [ [Lampa et al., 2019](https://doi.org/10.1093/gigascience/giz044) | [web](https://scipipe.org/) ]
-- [Reflow](https://github.com/grailbio/reflow) — A language and runtime for distributed, incremental
-data processing in the cloud
 
 ## General Bioinformatics Libraries
 
@@ -47,31 +45,35 @@ data processing in the cloud
 - [Gonetics](https://github.com/pbenner/gonetics) — Go bioinformatics library.
 - [Gonomics](https://github.com/vertgenlab/gonomics) — Toolkit and Go library for genomics and population genetics.
 [ [Au et al., 2023](https://doi.org/10.1093/bioinformatics/btad516) ]
-- [Grail Bioinformatics tools](https://github.com/grailbio/bio) — Bioinformatic infrastructure libraries.
 
 ## Proteomics and Genomics Analysis
 
 - [Philosopher](https://github.com/Nesvilab/philosopher) — PeptideProphet, PTMProphet, ProteinProphet, iProphet, Abacus,
 and FDR filtering.
 [ [da Veiga Leprevost et al., 2020](https://doi.org/10.1038/s41592-020-0912-y) ]
+- [GROOT](https://github.com/will-rowe/groot) — Resistome profiler that types antibiotic resistance genes in metagenomic
+samples with variation graphs.
+[ [Rowe and Winn, 2018](https://doi.org/10.1093/bioinformatics/bty387) ]
 - [samql](https://github.com/maragkakislab/samql) — SQL-like query language for the SAM/BAM file format.
+Stable; last commit on 2023-09-20.
 [ [Lee and Maragkakis, 2021](https://doi.org/10.1186/s12859-021-04390-3) ]
 
 ## Sequence Analysis and Manipulation
 
 - [SeqKit](https://github.com/shenwei356/seqkit) — Cross-platform and ultrafast toolkit for FASTA/Q file manipulation.
-[ [Shen et al., 2016](https://doi.org/10.1371/journal.pone.0163962) ]
+[ [Shen et al., 2016](https://doi.org/10.1371/journal.pone.0163962) |
+[Shen et al., 2024](https://doi.org/10.1002/imt2.191) ]
 - [KMCP](https://github.com/shenwei356/kmcp) — Accurate metagenomic profiling and fast large-scale sequence/genome
 searching.
 [ [Shen et al., 2022](https://doi.org/10.1093/bioinformatics/btac845) ]
+- [LexicMap](https://github.com/shenwei356/LexicMap) — Efficient nucleotide sequence alignment against millions of
+prokaryotic genomes.
+[ [Shen et al., 2025](https://doi.org/10.1038/s41587-025-02812-8) ]
 - [bio](https://github.com/shenwei356/bio) — Lightweight and high-performance bioinformatics package in Golang.
 - [unikmer](https://github.com/shenwei356/unikmer) — A versatile toolkit for k-mers with taxonomic information.
 - [bwt](https://github.com/shenwei356/bwt) — Burrows-Wheeler Transform and FM-index in Golang.
-- [gTaxon](https://github.com/shenwei356/gtaxon) — Fast, cross-platform NCBI taxonomy query tool with CLI and REST API;
-supports gi2taxid, taxid2taxon, name2taxid, and LCA.
-- [Gotranseq](https://github.com/feliixx/gotranseq) — Translate nucleic acid sequences to peptide sequences (like
-EMBOSS transeq).
-- [gofasta](https://github.com/virus-evolution/gofasta) — Command-line utilities for genomic epidemiology.
+Stable; last commit on 2023-04-07.
+- [gofasta](https://github.com/benjamincjackson/gofasta) — Command-line utilities for genomic epidemiology.
 [ [Jackson, 2022](https://doi.org/10.1093/bioinformatics/btac424) ]
 - [spexs2](https://github.com/egonelbre/spexs2) — An exhaustive sequence pattern search tool.
 [ [Rahni et al., 2022](https://doi.org/10.1038/s43856-022-00114-7) ]
@@ -82,6 +84,9 @@ EMBOSS transeq).
 [ [Lemoine and Gascuel, 2021](https://doi.org/10.1093/nargab/lqab075) ]
 - [goalign](https://github.com/evolbioinfo/goalign) — Command-line tools and API to manipulate multiple sequence
 alignments. [ [Lemoine and Gascuel, 2021](https://doi.org/10.1093/nargab/lqab075) ]
+- [CAMUS](https://github.com/jsdoublel/camus) — Infers level-1 phylogenetic networks from quartets and a constraint tree
+(early).
+[ [Willson and Warnow, 2026](https://doi.org/10.1093/bioinformatics/btag245) ]
 
 ## Variant Analysis and Manipulation
 
@@ -93,19 +98,18 @@ but smoothly.
 call format.
 - [goleft](https://github.com/brentp/goleft) — Collection of bioinformatics tools distributed under the MIT license
 in a single static binary.
-- [excord](https://github.com/brentp/excord) — Extract SV signal from a BAM.
-- [bcf](https://github.com/brentp/bcf) — BCF parsing in Golang.
+- [excord](https://github.com/brentp/excord) — Extract SV signal from a BAM. Stable; last commit on 2018-07-26.
 
 ## Data Manipulation and Querying
 
 - [taxonkit](https://github.com/shenwei356/taxonkit) — Practical and efficient NCBI Taxonomy Toolkit, supports creating
 NCBI-style taxdump files for custom taxonomies like GTDB/ICTV.
 [ [Shen and Ren, 2021](https://doi.org/10.1016/j.jgg.2021.03.006) ]
-- [bget](https://github.com/clindet/bget) — Portable command-line tool to query bioinformatics APIs, data,
-databases, and files.
 - [countminsketch](https://github.com/shenwei356/countminsketch) — Implementation of Count-Min Sketch in Golang.
 - [csvtk](https://github.com/shenwei356/csvtk) — Cross-platform, efficient, and practical CSV/TSV toolkit in Golang.
 [ [Shen et al., 2023](https://doi.org/10.5281/zenodo.8096728) ]
+- [atb-cli](https://github.com/AllTheBacteria/atb-cli) — Command-line tool to query the AllTheBacteria genomics database
+and download genome assemblies (early).
 
 ## DICOM Parsing
 
@@ -116,6 +120,9 @@ databases, and files.
 - [GNfinder](https://github.com/gnames/gnfinder) — Finds scientific names in UTF8 texts, PDF files,
 MS Word/Excel documents, URLs, etc.
 [ [Mozzherin et al., 2024](https://doi.org/10.5281/zenodo.11584025) ]
+- [GNparser](https://github.com/gnames/gnparser) — Splits scientific names into their semantic elements and normalizes
+them.
+[ [Mozzherin et al., 2017](https://doi.org/10.1186/s12859-017-1663-3) ]
 
 ## Biochemistry
 
