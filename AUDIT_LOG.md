@@ -11,6 +11,20 @@ Log ad hoc discovery scans and candidate reviews here.
   sequencing, sequence analysis, VCF, BAM, FASTA, FASTQ, phylogenetics, taxonomy; "written in Go", "implemented in Go",
   "Golang", "Go programming language".
 
+## Archive reviews
+
+### 2026-12-22
+
+The archive rule changed from 12 months to 3 years without activity, plus a check for signs of use.
+
+- Kept, last activity less than 3 years ago: SciPipe, bíogo, Gonetics, unikmer, smoove, vcfgo, goleft, countminsketch.
+- Kept as stable, with a sign of use:
+  - bwt: SeqKit depends on it.
+  - samql: 3 works from 2025 and 2026 cite its paper (OpenAlex).
+  - excord: a paper from 2024-12-31 uses it (PMC11686911).
+- Archived, no sign of use found: Reflow, Grail Bioinformatics tools, gTaxon, Gotranseq, bcf, bget.
+  - Sources: Europe PMC, pkg.go.dev, GitHub code search, GitHub issues.
+
 ## Candidate tracking
 
 ### Gonomics (vertgenlab/gonomics)
