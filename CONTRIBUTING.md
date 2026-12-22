@@ -4,18 +4,36 @@ Thank you for improving this list.
 
 ## Maintenance policy
 
-This list is curated. The main list includes actively maintained projects that we can recommend. Archived or removed
-projects belong in [ARCHIVED.md](ARCHIVED.md). Move entries after 12+ months of inactivity or if a project is
-explicitly archived/removed.
+This list is curated. The main list includes projects that are maintained or still in use and that we can recommend.
+Other projects belong in [ARCHIVED.md](ARCHIVED.md).
 
-Last full audit: 2026-02-02.
+Last full audit: 2026-12-22.
+
+### Archive rule
+
+A finished tool can stay useful without new commits. Age alone does not move an entry to
+[ARCHIVED.md](ARCHIVED.md). The last activity is the later of the last commit on the default branch and the latest
+release.
+
+| Case                                                                  | Action                                  |
+|-----------------------------------------------------------------------|-----------------------------------------|
+| Repository archived or removed, or the author ended the support       | Move to ARCHIVED.md                     |
+| Last activity less than 3 years ago                                   | Keep                                    |
+| Last activity more than 3 years ago, with a sign of use               | Keep, add "Stable; last commit on DATE" |
+| Last activity more than 3 years ago, with no sign of use              | Move to ARCHIVED.md                     |
+
+One sign of use is enough:
+
+- An active project depends on the tool, for example in its `go.mod`.
+- A paper from the last 2 years uses or cites the tool.
+- People, not bots, opened an issue or a pull request in the last 12 months.
 
 ## Audit checklist
 
 - Confirm the repository is reachable and not removed.
 - Check whether the repository is archived.
 - Update the description to match the repository summary or README.
-- Move archived/unmaintained projects to [ARCHIVED.md](ARCHIVED.md) with a short status note.
+- Apply the [archive rule](#archive-rule). Give each moved entry a short status note.
 
 ## Discovery workflow (ad hoc)
 
@@ -57,19 +75,19 @@ If a project is new and active but has fewer than 20 citations (or none), it can
 
 ## List placement conventions
 
-- Keep the main list for actively maintained tools only.
-- Move inactive/archived projects to [ARCHIVED.md](ARCHIVED.md).
+- Keep the main list for tools that are maintained or still in use.
+- Move other projects to [ARCHIVED.md](ARCHIVED.md) by the [archive rule](#archive-rule).
 - Within sections, optionally group by CLI, library, or workflow if it improves clarity.
 
 ## Key tools audit
 
-| Tool                                                   | Last checked | Notes  |
-|--------------------------------------------------------|--------------|--------|
-| [SciPipe](https://github.com/scipipe/scipipe)          | 2026-02-02   | Active |
-| [Philosopher](https://github.com/Nesvilab/philosopher) | 2026-02-02   | Active |
-| [SeqKit](https://github.com/shenwei356/seqkit)         | 2026-02-02   | Active |
-| [KMCP](https://github.com/shenwei356/kmcp)             | 2026-02-02   | Active |
-| [smoove](https://github.com/brentp/smoove)             | 2026-02-02   | Active |
-| [taxonkit](https://github.com/shenwei356/taxonkit)     | 2026-02-02   | Active |
-| [csvtk](https://github.com/shenwei356/csvtk)           | 2026-02-02   | Active |
-| [dicom](https://github.com/suyashkumar/dicom)          | 2026-02-02   | Active |
+| Tool                                                   | Last checked | Notes                     |
+|--------------------------------------------------------|--------------|---------------------------|
+| [SciPipe](https://github.com/scipipe/scipipe)          | 2026-12-22   | Last commit on 2024-07-04 |
+| [Philosopher](https://github.com/Nesvilab/philosopher) | 2026-12-22   | Active                    |
+| [SeqKit](https://github.com/shenwei356/seqkit)         | 2026-12-22   | Active                    |
+| [KMCP](https://github.com/shenwei356/kmcp)             | 2026-12-22   | Active                    |
+| [smoove](https://github.com/brentp/smoove)             | 2026-12-22   | Last commit on 2024-06-17 |
+| [taxonkit](https://github.com/shenwei356/taxonkit)     | 2026-12-22   | Active                    |
+| [csvtk](https://github.com/shenwei356/csvtk)           | 2026-12-22   | Active                    |
+| [dicom](https://github.com/suyashkumar/dicom)          | 2026-12-22   | Active                    |
