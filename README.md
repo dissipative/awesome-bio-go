@@ -39,6 +39,8 @@ See also [awesome-biology](https://github.com/raivivek/awesome-biology) and
 focusing on complex workflow constructs, compiling to a single binary, and providing powerful file naming and
 comprehensive audit reports for every output.
 [ [Lampa et al., 2019](https://doi.org/10.1093/gigascience/giz044) | [web](https://scipipe.org/) ]
+- [Funnel](https://github.com/calypr/funnel) — Toolkit for distributed task execution that implements the GA4GH Task
+Execution Schemas API.
 
 ## General Bioinformatics Libraries
 
@@ -47,6 +49,9 @@ comprehensive audit reports for every output.
 - [Gonetics](https://github.com/pbenner/gonetics) — Go bioinformatics library.
 - [Gonomics](https://github.com/vertgenlab/gonomics) — Toolkit and Go library for genomics and population genetics.
 [ [Au et al., 2023](https://doi.org/10.1093/bioinformatics/btad516) ]
+- [Poly](https://github.com/bebop/poly) — Library for synthetic biology and genetic engineering of organisms.
+- [DnaDesign](https://github.com/Koeng101/dnadesign) — Library for automated genetic design: DNA sequence parsers, primers,
+cloning simulation, and codon optimization. Started as a fork of Poly.
 
 ## Proteomics and Genomics Analysis
 
@@ -79,6 +84,14 @@ Stable; last commit on 2023-04-07.
 [ [Jackson, 2022](https://doi.org/10.1093/bioinformatics/btac424) ]
 - [spexs2](https://github.com/egonelbre/spexs2) — An exhaustive sequence pattern search tool.
 [ [Rahni et al., 2022](https://doi.org/10.1038/s43856-022-00114-7) ]
+- [Fur](https://github.com/EvolBioInf/fur) — Finds genomic regions that are unique to target genomes, as candidate
+genetic markers.
+[ [Haubold et al., 2021](https://doi.org/10.1093/bioinformatics/btab059) |
+[Vieira Mourato et al., 2024](https://doi.org/10.1093/bioadv/vbae113) ]
+- [Blini](https://github.com/fluhus/blini) — Lightweight nucleotide sequence search and dereplication (early).
+[ [Lavon, 2026](https://doi.org/10.21105/joss.09494) ]
+- [dsRNAmax](https://github.com/sfletc/dsRNAmax) — Designs double-stranded RNA for multiple target sequences and avoids
+off-target matches. [ [Fletcher et al., 2025](https://doi.org/10.1093/nargab/lqaf064) ]
 
 ## Phylogenetics and Alignments
 
@@ -89,6 +102,9 @@ alignments. [ [Lemoine and Gascuel, 2021](https://doi.org/10.1093/nargab/lqab075
 - [CAMUS](https://github.com/jsdoublel/camus) — Infers level-1 phylogenetic networks from quartets and a constraint tree
 (early).
 [ [Willson and Warnow, 2026](https://doi.org/10.1093/bioinformatics/btag245) ]
+- [PhyGeo](https://github.com/js-arias/phygeo) — Phylogenetic biogeography analysis with explicit geographic ranges and
+dynamic paleogeography. [ [Arias, 2024](https://doi.org/10.1093/sysbio/syae051) ]
+- [wfa](https://github.com/shenwei356/wfa) — Library and command-line tool for the wavefront alignment algorithm (early).
 
 ## Variant Analysis and Manipulation
 
@@ -100,6 +116,8 @@ but smoothly.
 call format.
 - [goleft](https://github.com/brentp/goleft) — Collection of bioinformatics tools distributed under the MIT license
 in a single static binary.
+- [irelate](https://github.com/brentp/irelate) — Library for streaming overlap, distance, and nearest-neighbor queries on
+sorted genomic intervals (BED, BAM, GFF, VCF).
 - [excord](https://github.com/brentp/excord) — Extract SV signal from a BAM. Stable; last commit on 2018-07-26.
 
 ## Data Manipulation and Querying
@@ -128,6 +146,8 @@ MS Word/Excel documents, URLs, etc.
 - [GNparser](https://github.com/gnames/gnparser) — Splits scientific names into their semantic elements and normalizes
 them.
 [ [Mozzherin et al., 2017](https://doi.org/10.1186/s12859-017-1663-3) ]
+- [GNverifier](https://github.com/gnames/gnverifier) — Verifies scientific names against more than 100 biodiversity
+databases.
 
 ## Biochemistry
 
