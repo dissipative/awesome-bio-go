@@ -40,6 +40,9 @@ See also [awesome-biology](https://github.com/raivivek/awesome-biology) and
 - [Philosopher](https://github.com/Nesvilab/philosopher) — PeptideProphet, PTMProphet, ProteinProphet, iProphet, Abacus,
 and FDR filtering.
 [ [da Veiga Leprevost et al., 2020](https://doi.org/10.1038/s41592-020-0912-y) ]
+- [GROOT](https://github.com/will-rowe/groot) — Resistome profiler that types antibiotic resistance genes in metagenomic
+samples with variation graphs.
+[ [Rowe and Winn, 2018](https://doi.org/10.1093/bioinformatics/bty387) ]
 
 ## Sequence Analysis and Manipulation
 
@@ -48,6 +51,9 @@ and FDR filtering.
 - [KMCP](https://github.com/shenwei356/kmcp) — Accurate metagenomic profiling and fast large-scale sequence/genome
 searching.
 [ [Shen et al., 2022](https://doi.org/10.1093/bioinformatics/btac845) ]
+- [LexicMap](https://github.com/shenwei356/LexicMap) — Efficient nucleotide sequence alignment against millions of
+prokaryotic genomes.
+[ [Shen et al., 2025](https://doi.org/10.1038/s41587-025-02812-8) ]
 - [bio](https://github.com/shenwei356/bio) — Lightweight and high-performance bioinformatics package in Golang.
 - [gofasta](https://github.com/virus-evolution/gofasta) — Command-line utilities for genomic epidemiology.
 [ [Jackson, 2022](https://doi.org/10.1093/bioinformatics/btac424) ]
@@ -60,6 +66,9 @@ searching.
 [ [Lemoine and Gascuel, 2021](https://doi.org/10.1093/nargab/lqab075) ]
 - [goalign](https://github.com/evolbioinfo/goalign) — Command-line tools and API to manipulate multiple sequence
 alignments. [ [Lemoine and Gascuel, 2021](https://doi.org/10.1093/nargab/lqab075) ]
+- [CAMUS](https://github.com/jsdoublel/camus) — Infers level-1 phylogenetic networks from quartets and a constraint tree
+(early).
+[ [Willson and Warnow, 2026](https://doi.org/10.1093/bioinformatics/btag245) ]
 
 ## Variant Analysis and Manipulation
 
@@ -73,6 +82,8 @@ NCBI-style taxdump files for custom taxonomies like GTDB/ICTV.
 [ [Shen and Ren, 2021](https://doi.org/10.1016/j.jgg.2021.03.006) ]
 - [csvtk](https://github.com/shenwei356/csvtk) — Cross-platform, efficient, and practical CSV/TSV toolkit in Golang.
 [ [Shen et al., 2023](https://doi.org/10.5281/zenodo.8096728) ]
+- [atb-cli](https://github.com/AllTheBacteria/atb-cli) — Command-line tool to query the AllTheBacteria genomics database
+and download genome assemblies (early).
 
 ## DICOM Parsing
 
@@ -83,6 +94,9 @@ NCBI-style taxdump files for custom taxonomies like GTDB/ICTV.
 - [GNfinder](https://github.com/gnames/gnfinder) — Finds scientific names in UTF8 texts, PDF files,
 MS Word/Excel documents, URLs, etc.
 [ [Mozzherin et al., 2024](https://doi.org/10.5281/zenodo.11584025) ]
+- [GNparser](https://github.com/gnames/gnparser) — Splits scientific names into their semantic elements and normalizes
+them.
+[ [Mozzherin et al., 2017](https://doi.org/10.1186/s12859-017-1663-3) ]
 
 ## Biochemistry
 
