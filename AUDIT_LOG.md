@@ -10,6 +10,10 @@ Log ad hoc discovery scans and candidate reviews here.
   Awesome-Bioinformatics, awesome-biology. Queries: language:Go with bioinformatics, genomics, metagenomics, proteomics,
   sequencing, sequence analysis, VCF, BAM, FASTA, FASTQ, phylogenetics, taxonomy; "written in Go", "implemented in Go",
   "Golang", "Go programming language".
+- 2026-12-22 (second run) — Sources: GitHub search and topics, Europe PMC, arXiv, OpenAlex, Crossref, JOSS, pkg.go.dev,
+  web search, Awesome-Bioinformatics, awesome-biology. Queries: as above, plus genome, DNA, RNA, protein, single-cell,
+  nanopore, k-mer, GWAS, DICOM, mass spectrometry, metagenome, minhash, GA4GH, synthetic biology, and the JOSS list of
+  papers in Go. The new triage criteria apply.
 
 ## Archive reviews
 
@@ -114,8 +118,8 @@ Source: GitHub, OpenAlex, Europe PMC
 Stars: 33  
 Citations: 19 (OpenAlex) for the 2021 paper, 5 for the 2024 paper  
 Last activity: Last commit 2026-12-15; v4.4 on 2026-09-29  
-Decision: Review  
-Notes: Finds unique genomic regions. One citation below the threshold for the main paper.
+Decision: Add (2026-12-22)  
+Notes: Finds unique genomic regions. Signals: two peer-reviewed papers about the tool and 33 stars.
 
 ### dsRNAmax (sfletc/dsRNAmax)
 
@@ -123,8 +127,9 @@ Source: GitHub, OpenAlex
 Stars: 5  
 Citations: 16 (OpenAlex)  
 Last activity: Last commit and v1.1.15-beta.1 on 2026-06-13  
-Decision: Review  
-Notes: dsRNA design; paper in 2025, but the repository dates from 2021, so "early" is doubtful.
+Decision: Add (2026-12-22)  
+Notes: dsRNA design. Signal: a peer-reviewed paper about the tool (2025). No "early" note, the repository dates from
+2021.
 
 ### Crypt4GH (neicnordic/crypt4gh)
 
@@ -132,8 +137,8 @@ Source: GitHub, OpenAlex
 Stars: 9  
 Citations: 26 (OpenAlex) for the file format  
 Last activity: Last commit 2026-12-18; v1.16.0 on 2026-09-30  
-Decision: Review  
-Notes: Go implementation of the GA4GH format; the citations belong to the standard, not to this tool.
+Decision: Reject (2026-12-22)  
+Notes: Go implementation of the GA4GH format. The paper describes the format, not this tool, and it has 9 stars.
 
 ### GNverifier (gnames/gnverifier)
 
@@ -141,8 +146,8 @@ Source: GitHub, Europe PMC
 Stars: 41  
 Citations: No paper  
 Last activity: Last commit and v1.3.11 on 2026-12-16  
-Decision: Review  
-Notes: Verifies scientific names; established, but no citation signal.
+Decision: Add (2026-12-22)  
+Notes: Verifies scientific names. Signal: 41 stars.
 
 ### Poly (bebop/poly)
 
@@ -150,8 +155,8 @@ Source: GitHub, Awesome-Bioinformatics, Europe PMC
 Stars: 739  
 Citations: No paper found  
 Last activity: Last commit 2026-07-31; v0.31.2 on 2024-10-21  
-Decision: Review  
-Notes: Synthetic biology library; many stars, but no citation signal.
+Decision: Add (2026-12-22)  
+Notes: Synthetic biology library. Signal: 739 stars. No "early" note, the repository dates from 2020.
 
 ### Funnel (calypr/funnel)
 
@@ -159,8 +164,8 @@ Source: GitHub, Europe PMC
 Stars: 144  
 Citations: No paper for the tool found  
 Last activity: Last commit 2026-11-30  
-Decision: Review  
-Notes: GA4GH task execution server; established, but no citation signal.
+Decision: Add (2026-12-22)  
+Notes: GA4GH task execution server. Signal: 144 stars.
 
 ### PhyGeo (js-arias/phygeo)
 
@@ -168,8 +173,9 @@ Source: GitHub, Europe PMC
 Stars: 6  
 Citations: 13 (OpenAlex)  
 Last activity: Last commit 2026-09-15; v0.4.0 on 2025-03-13  
-Decision: Review  
-Notes: Phylogenetic biogeography; paper in 2024, so "early" is doubtful.
+Decision: Add (2026-12-22)  
+Notes: Phylogenetic biogeography. Signal: a peer-reviewed paper (2024) whose abstract names PhyGeo as the
+implementation.
 
 ### BioBTree (tamerh/biobtree)
 
@@ -177,8 +183,8 @@ Source: GitHub, OpenAlex
 Stars: 21  
 Citations: 4 (OpenAlex) for the 2019 paper  
 Last activity: Last commit and v2.20.11 on 2026-12-12  
-Decision: Review  
-Notes: Biomedical graph database; low signal and much Python code beside Go.
+Decision: Reject (2026-12-22)  
+Notes: Biomedical graph database. About 60,000 lines of Python beside about 92,000 lines of Go without generated code.
 
 ### Gungnir (HKU-BAL/Gungnir)
 
@@ -186,8 +192,8 @@ Source: GitHub, OpenAlex
 Stars: 13  
 Citations: 5 (OpenAlex)  
 Last activity: Last commit 2026-03-02  
-Decision: Review  
-Notes: Codec for DNA data storage; new, but the bioinformatics fit is doubtful.
+Decision: Reject (2026-12-22)  
+Notes: Codec that stores digital data in DNA. It has a peer-reviewed paper, but no clear bioinformatics purpose.
 
 ### vcfilt (Kpmurshid/vcfilt)
 
@@ -195,8 +201,8 @@ Source: GitHub, Europe PMC
 Stars: 8  
 Citations: 0 (Europe PMC)  
 Last activity: Last commit 2026-04-18; v1.1.0 on 2026-04-11  
-Decision: Review  
-Notes: New VCF filter with a preprint; developed for two weeks only.
+Decision: Reject (2026-12-22)  
+Notes: New VCF filter. It has only a preprint and 8 stars.
 
 ### faqt (martinghunt/faqt)
 
@@ -204,8 +210,8 @@ Source: GitHub, pkg.go.dev
 Stars: 0  
 Citations: None  
 Last activity: Last commit and v0.14.1 on 2026-12-07  
-Decision: Review  
-Notes: New sequence toolkit, created in 2026-03; no external signal yet.
+Decision: Reject (2026-12-22)  
+Notes: New sequence toolkit, created in 2026-03. No paper and no stars.
 
 ### elPrep (ExaScience/elprep)
 
@@ -269,3 +275,111 @@ Citations: 6 (OpenAlex)
 Last activity: Last commit 2026-10-02; 3.2.1 on 2026-03-02  
 Decision: Reject  
 Notes: Low citation signal; large parts are in Ruby and TypeScript.
+
+### DVID (janelia-flyem/dvid)
+
+Source: GitHub, OpenAlex, Crossref  
+Stars: 204  
+Citations: 37 (OpenAlex), 34 (Crossref)  
+Last activity: Last commit 2026-12-22  
+Decision: Add (2026-12-22)  
+Notes: Data service for connectomics images and segmentations; paper in 2019.
+
+### Blini (fluhus/blini)
+
+Source: JOSS, GitHub, Crossref  
+Stars: 3  
+Citations: 0 (OpenAlex, Crossref)  
+Last activity: Last commit 2026-12-18; v2.0.1 on 2026-10-05  
+Decision: Add (2026-12-22)  
+Notes: Early. Sequence search and dereplication. Signal: a peer-reviewed JOSS paper (2026).
+
+### irelate (brentp/irelate)
+
+Source: GitHub, pkg.go.dev  
+Stars: 46  
+Citations: No paper  
+Last activity: Last commit and v0.0.2 on 2026-06-16  
+Decision: Add (2026-12-22)  
+Notes: Streaming relation of genomic intervals. Signal: 46 stars.
+
+### DnaDesign (Koeng101/dnadesign)
+
+Source: GitHub, pkg.go.dev  
+Stars: 39  
+Citations: No paper  
+Last activity: Last commit 2026-10-01  
+Decision: Add (2026-12-22)  
+Notes: Started as a fork of Poly in 2023, with its own development since then. Signal: 39 stars.
+
+### wfa (shenwei356/wfa)
+
+Source: GitHub  
+Stars: 33  
+Citations: No paper for the tool  
+Last activity: Last commit 2026-11-04  
+Decision: Add (2026-12-22)  
+Notes: Early. Wavefront alignment. Signal: 33 stars. The cited WFA paper describes the algorithm, not this tool.
+
+### Shock (MG-RAST/Shock)
+
+Source: GitHub, pkg.go.dev, OpenAlex  
+Stars: 52  
+Citations: 9 (OpenAlex)  
+Last activity: Last commit 2026-12-22  
+Decision: Reject (2026-12-22)  
+Notes: General object store for scientific data; no specific bioinformatics purpose.
+
+### dicomgraphics (fynelabs/dicomgraphics)
+
+Source: GitHub  
+Stars: 33  
+Citations: No paper  
+Last activity: Last commit 2026-10-17  
+Decision: Reject (2026-12-22)  
+Notes: Desktop viewer for medical images; no clear bioinformatics purpose.
+
+### axon (emer/axon)
+
+Source: GitHub  
+Stars: 40  
+Citations: Not checked  
+Last activity: Last commit and v2.0.22 on 2026-12-22  
+Decision: Reject (2026-12-22)  
+Notes: Neural network model for cognitive neuroscience; no clear bioinformatics purpose.
+
+### paired-kmers (quwubin/paired-kmers)
+
+Source: GitHub, pkg.go.dev, OpenAlex  
+Stars: 16  
+Citations: No paper found  
+Last activity: Last commit 2026-05-26  
+Decision: Reject (2026-12-22)  
+Notes: Finds conserved regions in diverse genomes. No paper and fewer than 30 stars.
+
+### mzRecal (524D/mzRecal)
+
+Source: Europe PMC, GitHub  
+Stars: 9  
+Citations: 2 (OpenAlex)  
+Last activity: Last push 2024-06-04  
+Decision: Reject (2026-12-22)  
+Notes: Inactive for more than 12 months.
+
+### COSIGT (davidebolo1993/cosigt)
+
+Source: Europe PMC, GitHub  
+Stars: 42  
+Citations: Not checked  
+Last activity: Last push 2026-11-16  
+Decision: Reject (2026-12-22)  
+Notes: Pangenome genotyper; the main language is Python.
+
+### OTTER (otterlab-bio/otter)
+
+Source: Europe PMC, GitHub  
+Stars: 4  
+Citations: 0 (OpenAlex)  
+Last activity: Last push 2026-12-22  
+Decision: Reject (2026-12-22)  
+Notes: Sequencing workflow in Go and Rust. It has only a preprint and 4 stars.
