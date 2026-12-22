@@ -64,14 +64,24 @@ Use these sources to find new Go bioinformatics tools, then record candidates in
 
 ## Triage criteria
 
-- Go implementation and a clear bioinformatics domain fit.
+Add a candidate only if it meets all of these:
+
+- Go is the main implementation language, and the bioinformatics domain fit is clear.
 - Not archived and not removed.
 - Active: recent commit or release within the last 12 months.
-- Signal: 20+ citations.
+- At least one signal:
+  - 20+ citations of a paper about the tool.
+  - A peer-reviewed paper about the tool, with any number of citations.
+  - 30+ stars on GitHub.
 
-### Low-signal exception
+A paper about a file format, a standard, or an earlier project is not a paper about the tool.
 
-If a project is new and active but has fewer than 20 citations (or none), it can be included with an "early" note.
+Decide "Add" or "Reject" for each candidate, and record the reason in `AUDIT_LOG.md`. Check a rejected candidate again
+after 6 months, or earlier if its data changed clearly.
+
+### Early note
+
+If a new project qualifies but has fewer than 20 citations, add an "early" note to its entry.
 
 ## List placement conventions
 
