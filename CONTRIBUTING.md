@@ -8,7 +8,7 @@ This list is curated. The main list includes actively maintained projects that w
 projects belong in [ARCHIVED.md](ARCHIVED.md). Move entries after 12+ months of inactivity or if a project is
 explicitly archived/removed.
 
-Last full audit: 2026-02-02.
+Last full audit: 2026-12-22.
 
 ## Audit checklist
 
@@ -65,11 +65,9 @@ If a project is new and active but has fewer than 20 citations (or none), it can
 
 | Tool                                                   | Last checked | Notes  |
 |--------------------------------------------------------|--------------|--------|
-| [SciPipe](https://github.com/scipipe/scipipe)          | 2026-02-02   | Active |
-| [Philosopher](https://github.com/Nesvilab/philosopher) | 2026-02-02   | Active |
-| [SeqKit](https://github.com/shenwei356/seqkit)         | 2026-02-02   | Active |
-| [KMCP](https://github.com/shenwei356/kmcp)             | 2026-02-02   | Active |
-| [smoove](https://github.com/brentp/smoove)             | 2026-02-02   | Active |
-| [taxonkit](https://github.com/shenwei356/taxonkit)     | 2026-02-02   | Active |
-| [csvtk](https://github.com/shenwei356/csvtk)           | 2026-02-02   | Active |
-| [dicom](https://github.com/suyashkumar/dicom)          | 2026-02-02   | Active |
+| [Philosopher](https://github.com/Nesvilab/philosopher) | 2026-12-22   | Active |
+| [SeqKit](https://github.com/shenwei356/seqkit)         | 2026-12-22   | Active |
+| [KMCP](https://github.com/shenwei356/kmcp)             | 2026-12-22   | Active |
+| [taxonkit](https://github.com/shenwei356/taxonkit)     | 2026-12-22   | Active |
+| [csvtk](https://github.com/shenwei356/csvtk)           | 2026-12-22   | Active |
+| [dicom](https://github.com/suyashkumar/dicom)          | 2026-12-22   | Active |
