@@ -83,7 +83,7 @@ Stable; last commit on 2023-04-07.
 - [gofasta](https://github.com/benjamincjackson/gofasta) — Command-line utilities for genomic epidemiology.
 [ [Jackson, 2022](https://doi.org/10.1093/bioinformatics/btac424) ]
 - [spexs2](https://github.com/egonelbre/spexs2) — An exhaustive sequence pattern search tool.
-[ [Rahni et al., 2022](https://doi.org/10.1038/s43856-022-00114-7) ]
+[ [Rähni et al., 2022](https://doi.org/10.1038/s43856-022-00114-7) ]
 - [Fur](https://github.com/EvolBioInf/fur) — Finds genomic regions that are unique to target genomes, as candidate
 genetic markers.
 [ [Haubold et al., 2021](https://doi.org/10.1093/bioinformatics/btab059) |
@@ -152,7 +152,7 @@ databases.
 ## Biochemistry
 
 - [goChem](https://github.com/rmera/gochem) — A library for Computational Chemistry in the Go programming language.
-[ [Dominguez et al., 2025](https://doi.org/10.1002/jcc.70004) ]
+[ [Domínguez et al., 2025](https://doi.org/10.1002/jcc.70004) ]
 
 ## Archived Projects
 
