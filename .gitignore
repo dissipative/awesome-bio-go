@@ -22,3 +22,6 @@ go.work
 
 # Other
 .idea
+
+# Chart, generated at deploy
+docs/tools-over-time.svg

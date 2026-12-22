@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # The chart reads the full history.
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Generate docs pages
@@ -33,6 +35,8 @@ jobs:
           cat README.md >> docs/index.md
           cp ARCHIVED.md docs/ARCHIVED.md
           cp CONTRIBUTING.md docs/CONTRIBUTING.md
+      - name: Generate the tools chart
+        run: go run scripts/chart.go docs/tools-over-time.svg
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
