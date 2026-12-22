@@ -6,7 +6,7 @@ ease of use, extensive libraries, and strong community support. Many existing bi
 already written in these languages, making it easier for new projects to build on top of existing solutions.
 
 However, Go's simplicity, performance, and concurrency make it a strong fit for compute-heavy pipelines and portable command-
-line tools. This list curates Go-based bioinformatics software that is actively maintained and useful in practice.
+line tools. This list curates Go-based bioinformatics software that is maintained or still in use.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for curation and audit policy, and [ARCHIVED.md](ARCHIVED.md) for inactive
 projects. Contributions are welcome via pull requests or issues.
