@@ -81,11 +81,13 @@ If a project is new and active but has fewer than 20 citations (or none), it can
 
 ## Key tools audit
 
-| Tool                                                   | Last checked | Notes  |
-|--------------------------------------------------------|--------------|--------|
-| [Philosopher](https://github.com/Nesvilab/philosopher) | 2026-12-22   | Active |
-| [SeqKit](https://github.com/shenwei356/seqkit)         | 2026-12-22   | Active |
-| [KMCP](https://github.com/shenwei356/kmcp)             | 2026-12-22   | Active |
-| [taxonkit](https://github.com/shenwei356/taxonkit)     | 2026-12-22   | Active |
-| [csvtk](https://github.com/shenwei356/csvtk)           | 2026-12-22   | Active |
-| [dicom](https://github.com/suyashkumar/dicom)          | 2026-12-22   | Active |
+| Tool                                                   | Last checked | Notes                     |
+|--------------------------------------------------------|--------------|---------------------------|
+| [SciPipe](https://github.com/scipipe/scipipe)          | 2026-12-22   | Last commit on 2024-07-04 |
+| [Philosopher](https://github.com/Nesvilab/philosopher) | 2026-12-22   | Active                    |
+| [SeqKit](https://github.com/shenwei356/seqkit)         | 2026-12-22   | Active                    |
+| [KMCP](https://github.com/shenwei356/kmcp)             | 2026-12-22   | Active                    |
+| [smoove](https://github.com/brentp/smoove)             | 2026-12-22   | Last commit on 2024-06-17 |
+| [taxonkit](https://github.com/shenwei356/taxonkit)     | 2026-12-22   | Active                    |
+| [csvtk](https://github.com/shenwei356/csvtk)           | 2026-12-22   | Active                    |
+| [dicom](https://github.com/suyashkumar/dicom)          | 2026-12-22   | Active                    |
