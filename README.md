@@ -47,7 +47,8 @@ samples with variation graphs.
 ## Sequence Analysis and Manipulation
 
 - [SeqKit](https://github.com/shenwei356/seqkit) — Cross-platform and ultrafast toolkit for FASTA/Q file manipulation.
-[ [Shen et al., 2016](https://doi.org/10.1371/journal.pone.0163962) ]
+[ [Shen et al., 2016](https://doi.org/10.1371/journal.pone.0163962) |
+[Shen et al., 2024](https://doi.org/10.1002/imt2.191) ]
 - [KMCP](https://github.com/shenwei356/kmcp) — Accurate metagenomic profiling and fast large-scale sequence/genome
 searching.
 [ [Shen et al., 2022](https://doi.org/10.1093/bioinformatics/btac845) ]
@@ -55,7 +56,7 @@ searching.
 prokaryotic genomes.
 [ [Shen et al., 2025](https://doi.org/10.1038/s41587-025-02812-8) ]
 - [bio](https://github.com/shenwei356/bio) — Lightweight and high-performance bioinformatics package in Golang.
-- [gofasta](https://github.com/virus-evolution/gofasta) — Command-line utilities for genomic epidemiology.
+- [gofasta](https://github.com/benjamincjackson/gofasta) — Command-line utilities for genomic epidemiology.
 [ [Jackson, 2022](https://doi.org/10.1093/bioinformatics/btac424) ]
 - [spexs2](https://github.com/egonelbre/spexs2) — An exhaustive sequence pattern search tool.
 [ [Rahni et al., 2022](https://doi.org/10.1038/s43856-022-00114-7) ]
