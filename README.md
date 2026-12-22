@@ -14,6 +14,8 @@ projects. Contributions are welcome via pull requests or issues.
 See also [awesome-biology](https://github.com/raivivek/awesome-biology) and
 [Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics).
 
+![Number of tools in the list over time](https://dissipative.github.io/awesome-bio-go/tools-over-time.svg)
+
 ## Table of Contents
 
 - [Awesome Bioinformatics Software in Go](#awesome-bioinformatics-software-in-go)
