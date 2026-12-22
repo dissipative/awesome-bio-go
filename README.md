@@ -110,6 +110,9 @@ NCBI-style taxdump files for custom taxonomies like GTDB/ICTV.
 - [countminsketch](https://github.com/shenwei356/countminsketch) — Implementation of Count-Min Sketch in Golang.
 - [csvtk](https://github.com/shenwei356/csvtk) — Cross-platform, efficient, and practical CSV/TSV toolkit in Golang.
 [ [Shen et al., 2023](https://doi.org/10.5281/zenodo.8096728) ]
+- [DVID](https://github.com/janelia-flyem/dvid) — Distributed, versioned data service for large image volumes and
+segmentations in connectomics.
+[ [Katz and Plaza, 2019](https://doi.org/10.3389/fncir.2019.00005) ]
 - [atb-cli](https://github.com/AllTheBacteria/atb-cli) — Command-line tool to query the AllTheBacteria genomics database
 and download genome assemblies (early).
 
