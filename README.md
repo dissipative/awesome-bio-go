@@ -88,6 +88,9 @@ Stable; last commit on 2023-04-07.
 genetic markers.
 [ [Haubold et al., 2021](https://doi.org/10.1093/bioinformatics/btab059) |
 [Vieira Mourato et al., 2024](https://doi.org/10.1093/bioadv/vbae113) ]
+- [MFEprimer](https://github.com/quwubin/MFEprimer-3.0) — Checks the quality of PCR primers: specificity, dimers, and
+hairpins. Distributed as binaries, without the source code.
+[ [Wang et al., 2019](https://doi.org/10.1093/nar/gkz351) ]
 - [Blini](https://github.com/fluhus/blini) — Lightweight nucleotide sequence search and dereplication (early).
 [ [Lavon, 2026](https://doi.org/10.21105/joss.09494) ]
 - [dsRNAmax](https://github.com/sfletc/dsRNAmax) — Designs double-stranded RNA for multiple target sequences and avoids
