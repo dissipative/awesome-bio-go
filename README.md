@@ -64,6 +64,9 @@ samples with variation graphs.
 - [samql](https://github.com/maragkakislab/samql) — SQL-like query language for the SAM/BAM file format.
 Stable; last commit on 2023-09-20.
 [ [Lee and Maragkakis, 2021](https://doi.org/10.1186/s12859-021-04390-3) ]
+- [Enhlink](https://gitlab.com/Grouumf/enhlinktools) — Infers enhancer-promoter linkages from single-cell ATAC-seq and
+multiome data.
+[ [Poirion et al., 2024](https://doi.org/10.1186/s13059-024-03374-9) ]
 
 ## Sequence Analysis and Manipulation
 
@@ -91,6 +94,11 @@ genetic markers.
 - [MFEprimer](https://github.com/quwubin/MFEprimer-3.0) — Checks the quality of PCR primers: specificity, dimers, and
 hairpins. Distributed as binaries, without the source code.
 [ [Wang et al., 2019](https://doi.org/10.1093/nar/gkz351) ]
+- [Neighbors](https://github.com/EvolBioInf/neighbors) — Finds the genomes of a target organism and of its closest
+relatives in GenBank and RefSeq, as input for marker discovery.
+[ [Vieira Mourato et al., 2024](https://doi.org/10.1093/bioadv/vbae113) ]
+- [Prim](https://github.com/EvolBioInf/prim) — Designs PCR primers and tests them with in silico PCR.
+[ [Vieira Mourato et al., 2024](https://doi.org/10.1093/bioadv/vbae113) ]
 - [Blini](https://github.com/fluhus/blini) — Lightweight nucleotide sequence search and dereplication (early).
 [ [Lavon, 2026](https://doi.org/10.21105/joss.09494) ]
 - [dsRNAmax](https://github.com/sfletc/dsRNAmax) — Designs double-stranded RNA for multiple target sequences and avoids
