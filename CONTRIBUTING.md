@@ -7,7 +7,7 @@ Thank you for improving this list.
 This list is curated. The main list includes projects that are maintained or still in use and that we can recommend.
 Other projects belong in [ARCHIVED.md](ARCHIVED.md).
 
-Last full audit: 2026-12-22.
+Last full audit: 2026-12-26.
 
 ### Archive rule
 
@@ -93,11 +93,11 @@ If a new project qualifies but has fewer than 20 citations, add an "early" note 
 
 | Tool                                                   | Last checked | Notes                     |
 |--------------------------------------------------------|--------------|---------------------------|
-| [SciPipe](https://github.com/scipipe/scipipe)          | 2026-12-22   | Last commit on 2024-07-04 |
-| [Philosopher](https://github.com/Nesvilab/philosopher) | 2026-12-22   | Active                    |
-| [SeqKit](https://github.com/shenwei356/seqkit)         | 2026-12-22   | Active                    |
-| [KMCP](https://github.com/shenwei356/kmcp)             | 2026-12-22   | Active                    |
-| [smoove](https://github.com/brentp/smoove)             | 2026-12-22   | Last commit on 2024-06-17 |
-| [taxonkit](https://github.com/shenwei356/taxonkit)     | 2026-12-22   | Active                    |
-| [csvtk](https://github.com/shenwei356/csvtk)           | 2026-12-22   | Active                    |
-| [dicom](https://github.com/suyashkumar/dicom)          | 2026-12-22   | Active                    |
+| [SciPipe](https://github.com/scipipe/scipipe)          | 2026-12-26   | Last commit on 2024-07-04 |
+| [Philosopher](https://github.com/Nesvilab/philosopher) | 2026-12-26   | Active                    |
+| [SeqKit](https://github.com/shenwei356/seqkit)         | 2026-12-26   | Active                    |
+| [KMCP](https://github.com/shenwei356/kmcp)             | 2026-12-26   | Active                    |
+| [smoove](https://github.com/brentp/smoove)             | 2026-12-26   | Last commit on 2024-06-17 |
+| [taxonkit](https://github.com/shenwei356/taxonkit)     | 2026-12-26   | Active                    |
+| [csvtk](https://github.com/shenwei356/csvtk)           | 2026-12-26   | Active                    |
+| [dicom](https://github.com/suyashkumar/dicom)          | 2026-12-26   | Active                    |
