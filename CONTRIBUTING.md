@@ -67,6 +67,8 @@ Use these sources to find new Go bioinformatics tools, then record candidates in
 Add a candidate only if it meets all of these:
 
 - Go is the main implementation language, and the bioinformatics domain fit is clear.
+- The Go source code is public. Readers use this list to find libraries and code for their own development, so a
+  repository that holds only binaries does not qualify.
 - Not archived and not removed.
 - Active: recent commit or release within the last 12 months.
 - At least one signal:

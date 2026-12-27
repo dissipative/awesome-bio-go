@@ -393,9 +393,9 @@ Source: Europe PMC, GitHub, OpenAlex, Crossref
 Stars: 78  
 Citations: 110 (OpenAlex)  
 Last activity: Last commit 2025-09-03; v4.5.2 on 2026-10-15  
-Decision: Add (2026-12-26)  
-Notes: Quality control of PCR primers. The repository holds only binaries. The 2019 paper says that the tool is written
-in Go, and the build information in the v4.5.2 binary confirms it (Go 1.26).
+Decision: Reject (2026-12-27)  
+Notes: Quality control of PCR primers, written in Go. Added on 2026-12-26, then removed: the repository holds only
+binaries, and the triage criteria now require public source code.
 
 ### Enhlink (Grouumf/enhlinktools)
 
