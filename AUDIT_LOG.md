@@ -14,6 +14,9 @@ Log ad hoc discovery scans and candidate reviews here.
   web search, Awesome-Bioinformatics, awesome-biology. Queries: as above, plus genome, DNA, RNA, protein, single-cell,
   nanopore, k-mer, GWAS, DICOM, mass spectrometry, metagenome, minhash, GA4GH, synthetic biology, and the JOSS list of
   papers in Go. The new triage criteria apply.
+- 2026-12-26 — Sources: GitHub search and topics, Europe PMC, bioRxiv, medRxiv, arXiv, OpenAlex, JOSS, pkg.go.dev, web
+  search, Awesome-Bioinformatics, awesome-biology. Queries: as above, for new repositories and publications, plus a
+  review of papers since 2010 whose full text names Go or Golang.
 
 ## Archive reviews
 
@@ -383,3 +386,162 @@ Citations: 0 (OpenAlex)
 Last activity: Last push 2026-12-22  
 Decision: Reject (2026-12-22)  
 Notes: Sequencing workflow in Go and Rust. It has only a preprint and 4 stars.
+
+### MFEprimer (quwubin/MFEprimer-3.0)
+
+Source: Europe PMC, GitHub, OpenAlex, Crossref  
+Stars: 78  
+Citations: 110 (OpenAlex)  
+Last activity: Last commit 2025-09-03; v4.5.2 on 2026-10-15  
+Decision: Add (2026-12-26)  
+Notes: Quality control of PCR primers. The repository holds only binaries. The 2019 paper says that the tool is written
+in Go, and the build information in the v4.5.2 binary confirms it (Go 1.26).
+
+### Enhlink (Grouumf/enhlinktools)
+
+Source: Europe PMC, GitLab, Crossref, OpenAlex  
+Stars: 1 (GitLab)  
+Citations: 8 (OpenAlex), 9 (Crossref)  
+Last activity: Last commit 2026-06-05  
+Decision: Add (2026-12-26)  
+Notes: Enhancer-promoter linkages from single-cell data. Signal: a peer-reviewed paper about the tool (2024). The
+repository is on GitLab and is 93% Go. No "early" note, it dates from 2022.
+
+### Neighbors (EvolBioInf/neighbors)
+
+Source: GitHub, Europe PMC, OpenAlex  
+Stars: 5  
+Citations: 5 (OpenAlex)  
+Last activity: Last commit 2026-12-24; 3.0 on 2026-09-22  
+Decision: Add (2026-12-26)  
+Notes: Finds target and neighbor genomes. Signal: a peer-reviewed paper (2024) that introduces the new Fur, Neighbors, and
+Prim. No "early" note, the repository dates from 2022.
+
+### Prim (EvolBioInf/prim)
+
+Source: GitHub, Europe PMC, OpenAlex  
+Stars: 0  
+Citations: 5 (OpenAlex)  
+Last activity: Last commit 2026-12-17; v0.2 on 2023-12-12  
+Decision: Add (2026-12-26)  
+Notes: Designs and tests PCR primers. Signal: the same paper as Neighbors, with its own section on Prim. It calls primer3
+and Blast. No "early" note, the repository dates from 2023.
+
+### Stan (EvolBioInf/stan)
+
+Source: GitHub, Europe PMC  
+Stars: 0  
+Citations: No paper about the tool  
+Last activity: Last commit 2026-12-15; v1.0 on 2024-06-22  
+Decision: Reject (2026-12-26)  
+Notes: Simulates target and neighbor sequences. The 2024 paper uses it only to make test data.
+
+### biobox (EvolBioInf/biobox)
+
+Source: GitHub, Europe PMC  
+Stars: 9  
+Citations: No paper about the tool  
+Last activity: Last commit 2026-12-15; v1.1 on 2024-12-12  
+Decision: Reject (2026-12-26)  
+Notes: Sequence analysis tools for a textbook. The 2024 paper only names it, and it has 9 stars.
+
+### CAPASYDIS (RametteLab/CAPASYDIS)
+
+Source: Europe PMC, GitHub, OpenAlex  
+Stars: 0  
+Citations: 0 (OpenAlex)  
+Last activity: Last commit 2026-06-23; v1.0.1 on 2025-09-04  
+Decision: Reject (2026-12-26)  
+Notes: Maps of sequence space, with a peer-reviewed paper (2026). The repository holds the scripts of that study, with
+about 180 KB of Go beside about 135 KB of R and more code in JavaScript.
+
+### SARST2 (NYCU-10lab/sarst)
+
+Source: Europe PMC, GitHub  
+Stars: 17  
+Citations: 0 (Europe PMC)  
+Last activity: Last commit 2025-09-17  
+Decision: Reject (2026-12-26)  
+Notes: Protein structure alignment, with a peer-reviewed paper (2025). Inactive for more than 12 months.
+
+### HEPRS (gersteinlab/HEPRS)
+
+Source: Europe PMC, GitHub  
+Stars: Not checked  
+Citations: 2 (Europe PMC)  
+Last activity: Last commit and v1.0.0 on 2025-07-13  
+Decision: Reject (2026-12-26)  
+Notes: Encrypted polygenic risk scores, with a peer-reviewed paper (2026). Inactive for more than 12 months.
+
+### kAAmer (zorino/kaamer)
+
+Source: Europe PMC, GitHub  
+Stars: 11  
+Citations: 8 (Europe PMC)  
+Last activity: Last commit 2022-06-06; v0.6.0 on 2021-10-27  
+Decision: Reject (2026-12-26)  
+Notes: Protein database based on k-mers, with a peer-reviewed paper (2022). Inactive for more than 12 months.
+
+### InvadeGo (RobertKofler/invadego)
+
+Source: Europe PMC, GitHub  
+Stars: 1  
+Citations: 11 (Europe PMC)  
+Last activity: Last commit on the default branch 2023-06-14; last push 2026-01-04  
+Decision: Reject (2026-12-26)  
+Notes: Simulates invasions of transposable elements. Inactive on the default branch for more than 12 months.
+
+### dnacli (alexcritschristoph/dnacli)
+
+Source: GitHub  
+Stars: 18  
+Citations: No paper found  
+Last activity: Last commit and v0.9.2 on 2026-11-23  
+Decision: Reject (2026-12-26)  
+Notes: Terminal viewer for BAM and SAM, created in 2026-08. No paper and fewer than 30 stars.
+
+### Pumbaa (lmtani/pumbaa)
+
+Source: GitHub  
+Stars: 22  
+Citations: No paper found  
+Last activity: Last push 2026-12-16  
+Decision: Reject (2026-12-26)  
+Notes: Client for the Cromwell workflow server. No paper and fewer than 30 stars.
+
+### GenomEvo (YejunWang/GenomEvo)
+
+Source: GitHub  
+Stars: 9  
+Citations: No paper, the README says "in preparation"  
+Last activity: Last commit and V2.0 on 2026-07-24  
+Decision: Reject (2026-12-26)  
+Notes: Pipeline for bacterial genome evolution in Python and Go. No paper and fewer than 30 stars.
+
+### PTRA (ExaScience/ptra)
+
+Source: Europe PMC, GitHub  
+Stars: 9  
+Citations: 8 (Europe PMC)  
+Last activity: Last commit and v.1.0.0 on 2026-03-26  
+Decision: Reject (2026-12-26)  
+Notes: Analyzes medical event histories of patients, with a peer-reviewed paper (2023). Health informatics, no clear
+bioinformatics purpose.
+
+### CloudForest (ryanbressler/CloudForest)
+
+Source: Europe PMC, GitHub  
+Stars: 749  
+Citations: 2 (Europe PMC)  
+Last activity: Last commit 2022-02-04  
+Decision: Reject (2026-12-26)  
+Notes: Random forests for biological data, with a peer-reviewed paper (2015). Inactive for more than 12 months.
+
+### HULK (will-rowe/hulk)
+
+Source: Europe PMC, GitHub  
+Stars: 56  
+Citations: 16 (Europe PMC)  
+Last activity: Last commit 2023-05-25; 1.0.0 on 2019-07-15  
+Decision: Reject (2026-12-26)  
+Notes: Histogram sketching of microbiome data, with a peer-reviewed paper (2019). Inactive for more than 12 months.
