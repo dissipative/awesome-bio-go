@@ -227,12 +227,14 @@ Notes: Inactive for more than 12 months.
 
 ### biogo/hts (biogo/hts)
 
-Source: GitHub  
+Source: GitHub, Crossref, OpenAlex  
 Stars: 132  
-Citations: Not checked  
-Last activity: Last commit 2024-03-29  
-Decision: Reject  
-Notes: Inactive for more than 12 months.
+Citations: 4 (OpenAlex, Crossref)  
+Last activity: Last commit and v1.4.5 on 2024-03-28  
+Decision: Add (2026-12-27)  
+Notes: SAM and BAM library. Rejected before for 12 months without activity. The limit is now 3 years for a library that
+a tool on this list depends on. 11 listed tools depend on this one, for example SeqKit, gofasta, and vcfanno. Signals: a
+peer-reviewed JOSS paper (2017) and 132 stars.
 
 ### Bartender (Martini-Force-Field-Initiative/Bartender)
 
@@ -296,6 +298,16 @@ Citations: 0 (OpenAlex, Crossref)
 Last activity: Last commit 2026-12-18; v2.0.1 on 2026-10-05  
 Decision: Add (2026-12-22)  
 Notes: Early. Sequence search and dereplication. Signal: a peer-reviewed JOSS paper (2026).
+
+### biostuff (fluhus/biostuff)
+
+Source: GitHub, Europe PMC, OpenAlex, pkg.go.dev  
+Stars: 8  
+Citations: No paper  
+Last activity: Last commit and v1.5.0 on 2026-10-21  
+Decision: Add (2026-12-27)  
+Notes: Library with parsers, alignment, and Mash distance. Signal: Blini, a tool on this list, depends on it in its
+`go.mod`. No "early" note, the repository dates from 2014.
 
 ### irelate (brentp/irelate)
 

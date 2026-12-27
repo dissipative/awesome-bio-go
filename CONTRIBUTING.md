@@ -70,11 +70,13 @@ Add a candidate only if it meets all of these:
 - The Go source code is public. Readers use this list to find libraries and code for their own development, so a
   repository that holds only binaries does not qualify.
 - Not archived and not removed.
-- Active: recent commit or release within the last 12 months.
+- Active: recent commit or release within the last 12 months. If a tool on this list depends directly on a library, the
+  limit for that library is 3 years, as in the [archive rule](#archive-rule).
 - At least one signal:
   - 20+ citations of a paper about the tool.
   - A peer-reviewed paper about the tool, with any number of citations.
   - 30+ stars on GitHub.
+  - For a library: a tool on this list depends on it directly, for example in its `go.mod`.
 
 A paper about a file format, a standard, or an earlier project is not a paper about the tool.
 

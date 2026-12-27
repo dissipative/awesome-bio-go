@@ -46,12 +46,17 @@ Execution Schemas API.
 
 - [bíogo](https://github.com/biogo/biogo) — Bioinformatics library for Go.
 [ [Kortschak et al., 2017](https://doi.org/10.21105/joss.00167) ]
+- [bíogo/hts](https://github.com/biogo/hts) — Library to read and write SAM and BAM files, with BAI, CSI, and tabix
+indexes and BGZF compression.
+[ [Kortschak et al., 2017](https://doi.org/10.21105/joss.00168) ]
 - [Gonetics](https://github.com/pbenner/gonetics) — Go bioinformatics library.
 - [Gonomics](https://github.com/vertgenlab/gonomics) — Toolkit and Go library for genomics and population genetics.
 [ [Au et al., 2023](https://doi.org/10.1093/bioinformatics/btad516) ]
 - [Poly](https://github.com/bebop/poly) — Library for synthetic biology and genetic engineering of organisms.
 - [DnaDesign](https://github.com/Koeng101/dnadesign) — Library for automated genetic design: DNA sequence parsers, primers,
 cloning simulation, and codon optimization. Started as a fork of Poly.
+- [biostuff](https://github.com/fluhus/biostuff) — Minimalist computational biology packages: parsers for common file
+formats, sequence alignment, Mash distance, and interval lookup.
 
 ## Proteomics and Genomics Analysis
 
