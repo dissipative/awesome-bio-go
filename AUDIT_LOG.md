@@ -17,6 +17,9 @@ Log ad hoc discovery scans and candidate reviews here.
 - 2026-12-26 — Sources: GitHub search and topics, Europe PMC, bioRxiv, medRxiv, arXiv, OpenAlex, JOSS, pkg.go.dev, web
   search, Awesome-Bioinformatics, awesome-biology. Queries: as above, for new repositories and publications, plus a
   review of papers since 2010 whose full text names Go or Golang.
+- 2027-01-02 — Sources: GitHub search and topics, Europe PMC, arXiv, OpenAlex, JOSS, pkg.go.dev, web search,
+  Awesome-Bioinformatics, awesome-biology. Queries: as above, for new repositories and publications, plus a review of the
+  direct dependencies in the `go.mod` files of the listed tools.
 
 ## Archive reviews
 
@@ -557,3 +560,230 @@ Citations: 16 (Europe PMC)
 Last activity: Last commit 2023-05-25; 1.0.0 on 2019-07-15  
 Decision: Reject (2026-12-26)  
 Notes: Histogram sketching of microbiome data, with a peer-reviewed paper (2019). Inactive for more than 12 months.
+
+### bix (brentp/bix)
+
+Source: GitHub, pkg.go.dev  
+Stars: 10  
+Citations: No paper about the tool  
+Last activity: Last commit 2026-11-12  
+Decision: Add (2027-01-02)  
+Notes: Tabix reader. Signal: vcfanno and irelate, tools on this list, depend on it in their `go.mod`. No "early" note,
+the repository dates from 2015.
+
+### bgzip (shenwei356/bgzip)
+
+Source: GitHub, pkg.go.dev  
+Stars: 0  
+Citations: No paper about the tool  
+Last activity: Last commit and v0.1.1 on 2026-12-15  
+Decision: Add (2027-01-02)  
+Notes: Early. Created in 2026-12. Reads and writes BGZF. Signal: bio, a library on this list, depends on it in its
+`go.mod` and imports it.
+
+### lexichash (shenwei356/lexichash)
+
+Source: GitHub, pkg.go.dev  
+Stars: 7  
+Citations: No paper about the tool  
+Last activity: Last commit and v0.7.2 on 2026-11-08  
+Decision: Add (2027-01-02)  
+Notes: Signal: LexicMap, a tool on this list, depends on it in its `go.mod`. The LexicHash paper describes the method,
+not this library. No "early" note, the repository dates from 2023.
+
+### timetree (js-arias/timetree)
+
+Source: GitHub, pkg.go.dev  
+Stars: 0  
+Citations: No paper about the tool  
+Last activity: Last commit 2026-11-04  
+Decision: Add (2027-01-02)  
+Notes: Time-calibrated phylogenetic trees. Signal: PhyGeo, a tool on this list, depends on it in its `go.mod`. No
+"early" note, the repository dates from 2022.
+
+### ranges (js-arias/ranges)
+
+Source: GitHub, pkg.go.dev  
+Stars: 0  
+Citations: No paper about the tool  
+Last activity: Last commit 2025-05-23  
+Decision: Add (2027-01-02)  
+Notes: Distribution ranges of species. Signal: PhyGeo, a tool on this list, depends on it in its `go.mod`. The limit
+of 3 years for libraries applies. No "early" note, the repository dates from 2022.
+
+### store (biogo/store)
+
+Source: GitHub, pkg.go.dev  
+Stars: 39  
+Citations: Not checked  
+Last activity: Last commit 2020-11-21  
+Decision: Reject (2027-01-02)  
+Notes: Library that a listed tool depends on (bíogo, goleft), but inactive for more than 3 years.
+
+### graph (biogo/graph)
+
+Source: GitHub, pkg.go.dev  
+Stars: 4  
+Citations: Not checked  
+Last activity: Last commit 2015-03-17  
+Decision: Reject (2027-01-02)  
+Notes: Library that a listed tool depends on (bíogo), but inactive for more than 3 years.
+
+### nthash (will-rowe/nthash)
+
+Source: GitHub, pkg.go.dev  
+Stars: 20  
+Citations: Not checked  
+Last activity: Last commit and v0.4.0 on 2021-09-16  
+Decision: Reject (2027-01-02)  
+Notes: Library that a listed tool depends on (GROOT, bio, unikmer), but inactive for more than 3 years.
+
+### gfa (will-rowe/gfa)
+
+Source: GitHub, pkg.go.dev  
+Stars: 6  
+Citations: Not checked  
+Last activity: Last commit 2019-05-02  
+Decision: Reject (2027-01-02)  
+Notes: Library that a listed tool depends on (GROOT), but inactive for more than 3 years.
+
+### faidx (brentp/faidx)
+
+Source: GitHub, pkg.go.dev  
+Stars: 3  
+Citations: Not checked  
+Last activity: Last commit 2020-03-01  
+Decision: Reject (2027-01-02)  
+Notes: Library that a listed tool depends on (goleft, smoove), but inactive for more than 3 years.
+
+### unik (shenwei356/unik)
+
+Source: GitHub, pkg.go.dev  
+Stars: 7  
+Citations: Not checked  
+Last activity: Last commit 2022-06-15  
+Decision: Reject (2027-01-02)  
+Notes: Library that a listed tool depends on (KMCP, unikmer), but inactive for more than 3 years.
+
+### kmers (shenwei356/kmers)
+
+Source: GitHub, pkg.go.dev  
+Stars: 9  
+Citations: Not checked  
+Last activity: Last commit 2023-11-14  
+Decision: Reject (2027-01-02)  
+Notes: Library that a listed tool depends on (LexicMap, bio, unikmer), but inactive for more than 3 years.
+
+### sus (EvolBioInf/sus)
+
+Source: GitHub, pkg.go.dev  
+Stars: 0  
+Citations: Not checked  
+Last activity: Last commit 2023-03-20  
+Decision: Reject (2027-01-02)  
+Notes: Library that a listed tool depends on (Fur), but inactive for more than 3 years.
+
+### fasta (EvolBioInf/fasta)
+
+Source: GitHub, pkg.go.dev  
+Stars: 0  
+Citations: Not checked  
+Last activity: Last commit 2025-11-21  
+Decision: Reject (2027-01-02)  
+Notes: FASTA library. Fur and Prim depend on it. It has no license, so readers cannot reuse the code in their own
+development.
+
+### nwk (EvolBioInf/nwk)
+
+Source: GitHub, pkg.go.dev  
+Stars: 2  
+Citations: Not checked  
+Last activity: Last commit 2026-12-15  
+Decision: Reject (2027-01-02)  
+Notes: Newick library. Neighbors depends on it. It has no license, so readers cannot reuse the code in their own
+development.
+
+### esa (EvolBioInf/esa)
+
+Source: GitHub, pkg.go.dev  
+Stars: 0  
+Citations: Not checked  
+Last activity: Last commit 2026-12-24  
+Decision: Reject (2027-01-02)  
+Notes: Enhanced suffix array. Fur depends on it. It has no license, so readers cannot reuse the code in their own
+development.
+
+### chr (IvanTsers/chr)
+
+Source: GitHub, pkg.go.dev  
+Stars: 0  
+Citations: Not checked  
+Last activity: Last commit 2026-03-05  
+Decision: Reject (2027-01-02)  
+Notes: Search of common homologous regions. Fur depends on it. It has no license, so readers cannot reuse the code in
+their own development.
+
+### gnabbr (gnames/gnabbr)
+
+Source: GitHub, pkg.go.dev  
+Stars: 0  
+Citations: No paper about the tool  
+Last activity: Last commit and v0.0.2 on 2026-12-17  
+Decision: Reject (2027-01-02)  
+Notes: Expands abbreviated genus names. GNfinder depends on it, but the README says "early development", and it needs
+the GNames service.
+
+### GBIFer (js-arias/gbifer)
+
+Source: GitHub, pkg.go.dev  
+Stars: 1  
+Citations: No paper about the tool  
+Last activity: Last commit 2025-06-12  
+Decision: Reject (2027-01-02)  
+Notes: Command-line tool for GBIF occurrence tables. Inactive for more than 12 months. The dependency signal is only
+for libraries.
+
+### bíogo/ncbi (biogo/ncbi)
+
+Source: JOSS, GitHub  
+Stars: 22  
+Citations: Not checked  
+Last activity: Last commit 2021-06-27  
+Decision: Reject (2027-01-02)  
+Notes: Interfaces to NCBI services, with a JOSS paper (2017). Inactive for more than 3 years.
+
+### simillate (tseemann/simillate)
+
+Source: GitHub  
+Stars: 0  
+Citations: No paper found  
+Last activity: Last commit 2027-01-02  
+Decision: Reject (2027-01-02)  
+Notes: Simulates Illumina reads, created on 2027-01-01. No paper and fewer than 30 stars.
+
+### wedge (famiji/wedge)
+
+Source: GitHub  
+Stars: 0  
+Citations: No paper found  
+Last activity: Last commit 2027-01-02; v0.4.1 on 2026-12-31  
+Decision: Reject (2027-01-02)  
+Notes: Finds bacterial insertion sequences, created on 2026-12-30. No paper and fewer than 30 stars.
+
+### thaw (famiji/thaw)
+
+Source: GitHub  
+Stars: 0  
+Citations: No paper found  
+Last activity: Last commit 2027-01-02; v0.3.0 on 2026-12-31  
+Decision: Reject (2027-01-02)  
+Notes: Finds integrative elements in bacterial genomes, created on 2026-12-31. No paper and fewer than 30 stars.
+
+### winbbi (noesisthink/winbbi)
+
+Source: GitHub  
+Stars: 8  
+Citations: No paper found  
+Last activity: Last commit 2026-04-21  
+Decision: Reject (2027-01-02)  
+Notes: BigWig reader for Windows. No paper and fewer than 30 stars.
