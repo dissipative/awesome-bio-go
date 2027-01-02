@@ -49,6 +49,9 @@ Execution Schemas API.
 - [bíogo/hts](https://github.com/biogo/hts) — Library to read and write SAM and BAM files, with BAI, CSI, and tabix
 indexes and BGZF compression.
 [ [Kortschak et al., 2017](https://doi.org/10.21105/joss.00168) ]
+- [bix](https://github.com/brentp/bix) — Library to query tabix-indexed files, with a cache for repeated queries.
+- [bgzip](https://github.com/shenwei356/bgzip) — Library and command-line tool to read and write blocked gzip (BGZF) files
+in parallel, with random access (early).
 - [Gonetics](https://github.com/pbenner/gonetics) — Go bioinformatics library.
 - [Gonomics](https://github.com/vertgenlab/gonomics) — Toolkit and Go library for genomics and population genetics.
 [ [Au et al., 2023](https://doi.org/10.1093/bioinformatics/btad516) ]
@@ -88,6 +91,8 @@ prokaryotic genomes.
 - [unikmer](https://github.com/shenwei356/unikmer) — A versatile toolkit for k-mers with taxonomic information.
 - [bwt](https://github.com/shenwei356/bwt) — Burrows-Wheeler Transform and FM-index in Golang.
 Stable; last commit on 2023-04-07.
+- [lexichash](https://github.com/shenwei356/lexichash) — Library that implements the LexicHash method to sketch and compare
+sequences.
 - [gofasta](https://github.com/benjamincjackson/gofasta) — Command-line utilities for genomic epidemiology.
 [ [Jackson, 2022](https://doi.org/10.1093/bioinformatics/btac424) ]
 - [spexs2](https://github.com/egonelbre/spexs2) — An exhaustive sequence pattern search tool.
@@ -117,6 +122,9 @@ alignments. [ [Lemoine and Gascuel, 2021](https://doi.org/10.1093/nargab/lqab075
 [ [Willson and Warnow, 2026](https://doi.org/10.1093/bioinformatics/btag245) ]
 - [PhyGeo](https://github.com/js-arias/phygeo) — Phylogenetic biogeography analysis with explicit geographic ranges and
 dynamic paleogeography. [ [Arias, 2024](https://doi.org/10.1093/sysbio/syae051) ]
+- [timetree](https://github.com/js-arias/timetree) — Library and command-line tool for time-calibrated phylogenetic trees.
+- [ranges](https://github.com/js-arias/ranges) — Library and command-line tool for the geographic distribution ranges of
+species, as points or probability densities on a pixelated globe.
 - [wfa](https://github.com/shenwei356/wfa) — Library and command-line tool for the wavefront alignment algorithm (early).
 
 ## Variant Analysis and Manipulation
